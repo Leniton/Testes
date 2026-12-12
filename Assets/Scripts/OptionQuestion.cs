@@ -5,7 +5,7 @@ using UnityEngine.UIElements;
 
 namespace Form
 {
-    public class OptionQuestion : Question<int>
+    public class OptionQuestion : VisualElement
     {
         public List<string> answers { get; protected set; }
         
