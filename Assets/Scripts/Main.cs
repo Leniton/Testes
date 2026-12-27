@@ -16,11 +16,13 @@ public class Main : MonoBehaviour
         root.AlignItems(Align.Center)
             .JustifyContent(Justify.Center);
         VisualElement container;
-        root.Add(container = new VisualElement()
-            .BgColor(Color.grey)
-            .Size(500,800));
-        container.Add(new OptionQuestion(false, "a", "b", "c")
-            .MinSize(300)
-            .BgColor(Color.darkGreen));
+        IDirector director = new TestDirector();
+        director.Setup(root);
+        // root.Add(container = new VisualElement()
+        //     .BgColor(Color.grey)
+        //     .Size(500,800));
+        // container.Add(new OptionQuestion(false, "a", "b", "c")
+        //     .MinSize(300)
+        //     .BgColor(Color.darkGreen));
     }
 }
